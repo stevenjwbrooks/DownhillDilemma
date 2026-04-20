@@ -1,0 +1,11 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="fullscreen">
+        <ui:Label name="title-label" text="Select Mountain" class="title" />
+        <ui:VisualElement name="carousel" class="carousel">
+            <ui:Button name="left-arrow" text="◀" class="arrow-button" />
+            <ui:VisualElement name="card-container" class="card-container" />
+            <ui:Button name="right-arrow" text="▶" class="arrow-button" />
+        </ui:VisualElement>
+        <ui:Button name="back-button" text="Back" class="menu-button" />
+    </ui:VisualElement>
+</ui:UXML>

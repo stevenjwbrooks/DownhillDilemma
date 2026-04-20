@@ -1,0 +1,19 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="fullscreen">
+        <ui:VisualElement name="container" class="menu-container">
+            <ui:Label name="title-label" text="Store" class="title" />
+            <ui:VisualElement name="tab-bar" class="tab-bar">
+                <ui:Button name="tab-cosmetics-button" text="Cosmetics" class="tab-button tab-active" />
+                <ui:Button name="tab-remove-ads-button" text="Remove Ads" class="tab-button" />
+            </ui:VisualElement>
+            <ui:VisualElement name="cosmetics-panel" class="store-panel">
+                <ui:Label text="No cosmetics available yet." class="store-placeholder" />
+            </ui:VisualElement>
+            <ui:VisualElement name="remove-ads-panel" class="store-panel hidden">
+                <ui:Label text="Remove all ads for a one-time purchase." class="store-placeholder" />
+                <ui:Button name="remove-ads-button" text="Remove Ads" class="menu-button" />
+            </ui:VisualElement>
+            <ui:Button name="back-button" text="Back" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

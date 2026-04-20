@@ -1,0 +1,15 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="fullscreen overlay">
+        <ui:VisualElement name="container" class="menu-container">
+            <ui:Label name="title-label" text="Game Over" class="title" />
+            <ui:Label name="session-peak-label" text="Your Peak: 0" class="result-label" />
+            <ui:Label name="high-score-label" text="Best: 0" class="result-label" />
+            <ui:Label name="new-record-label" text="NEW RECORD!" class="new-record-label hidden" />
+            <ui:Label name="unlock-label" text="" class="unlock-label hidden" />
+            <ui:VisualElement name="navigation-buttons" class="hidden">
+                <ui:Button name="restart-button" text="Restart" class="menu-button" />
+                <ui:Button name="mode-selection-button" text="Mode Selection" class="menu-button" />
+            </ui:VisualElement>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

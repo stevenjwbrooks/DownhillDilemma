@@ -1,0 +1,12 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="fullscreen overlay">
+        <ui:VisualElement name="container" class="menu-container">
+            <ui:Label name="title-label" text="Inventory" class="title" />
+            <ui:ScrollView name="item-scroll-view" class="inventory-scroll">
+                <ui:VisualElement name="item-list" class="item-list" />
+            </ui:ScrollView>
+            <ui:Button name="unequip-button" text="Unequip" class="menu-button" />
+            <ui:Button name="close-button" text="Close" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

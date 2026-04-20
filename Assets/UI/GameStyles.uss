@@ -1,0 +1,303 @@
+/* ===== Shared layout ===== */
+
+.fullscreen {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    align-items: center;
+    justify-content: center;
+}
+
+.overlay {
+    background-color: rgba(0, 0, 0, 0.75);
+}
+
+.hidden {
+    display: none;
+}
+
+/* ===== Menu container ===== */
+
+.menu-container {
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(10, 20, 40, 0.92);
+    border-radius: 16px;
+    padding: 40px;
+    min-width: 380px;
+}
+
+/* ===== Typography ===== */
+
+.title {
+    font-size: 36px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    margin-bottom: 32px;
+}
+
+.result-label {
+    font-size: 22px;
+    color: rgb(200, 220, 255);
+    margin-bottom: 8px;
+}
+
+.new-record-label {
+    font-size: 26px;
+    color: rgb(255, 230, 60);
+    -unity-font-style: bold;
+    margin-bottom: 8px;
+}
+
+.unlock-label {
+    font-size: 18px;
+    color: rgb(120, 255, 180);
+    margin-bottom: 16px;
+}
+
+/* ===== Buttons ===== */
+
+.menu-button {
+    width: 280px;
+    height: 52px;
+    margin-top: 12px;
+    background-color: rgb(30, 90, 180);
+    border-radius: 10px;
+    border-width: 0;
+    color: rgb(255, 255, 255);
+    font-size: 20px;
+    -unity-font-style: bold;
+    cursor: link;
+}
+
+.menu-button:hover {
+    background-color: rgb(50, 120, 220);
+}
+
+.menu-button:active {
+    background-color: rgb(20, 60, 140);
+}
+
+/* ===== Settings sliders ===== */
+
+.slider-row {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 16px;
+    width: 320px;
+}
+
+.slider-label {
+    width: 80px;
+    color: rgb(200, 220, 255);
+    font-size: 16px;
+}
+
+.volume-slider {
+    flex-grow: 1;
+}
+
+/* ===== Store tabs ===== */
+
+.tab-bar {
+    flex-direction: row;
+    margin-bottom: 20px;
+}
+
+.tab-button {
+    width: 140px;
+    height: 44px;
+    margin: 0 4px;
+    background-color: rgb(40, 60, 100);
+    border-radius: 8px;
+    border-width: 0;
+    color: rgb(180, 200, 240);
+    font-size: 16px;
+    cursor: link;
+}
+
+.tab-button:hover {
+    background-color: rgb(60, 90, 150);
+}
+
+.tab-active {
+    background-color: rgb(30, 90, 180);
+    color: rgb(255, 255, 255);
+}
+
+.store-panel {
+    align-items: center;
+    min-height: 120px;
+    margin-bottom: 16px;
+}
+
+.store-placeholder {
+    color: rgb(160, 180, 210);
+    font-size: 15px;
+    margin-bottom: 16px;
+}
+
+/* ===== Mode Selection carousel ===== */
+
+.carousel {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.arrow-button {
+    width: 60px;
+    height: 60px;
+    background-color: rgb(30, 90, 180);
+    border-radius: 30px;
+    border-width: 0;
+    color: rgb(255, 255, 255);
+    font-size: 24px;
+    cursor: link;
+}
+
+.arrow-button:hover {
+    background-color: rgb(50, 120, 220);
+}
+
+.card-container {
+    width: 320px;
+    min-height: 220px;
+    align-items: center;
+}
+
+/* ===== Mountain card ===== */
+
+.mountain-card {
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(20, 40, 80, 0.95);
+    border-radius: 14px;
+    padding: 28px;
+    width: 300px;
+}
+
+.card-title {
+    font-size: 26px;
+    color: rgb(255, 255, 255);
+    -unity-font-style: bold;
+    margin-bottom: 16px;
+}
+
+.locked-overlay {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    background-color: rgba(0, 0, 0, 0.65);
+    border-radius: 14px;
+    align-items: center;
+    justify-content: center;
+}
+
+.requirement-label {
+    color: rgb(255, 180, 60);
+    font-size: 15px;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    padding: 8px;
+}
+
+/* ===== HUD ===== */
+
+.hud-root {
+    position: absolute;
+    left: 0;
+    top: 0;
+    right: 0;
+    bottom: 0;
+}
+
+.hud-top-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    flex-direction: row;
+    justify-content: space-around;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 8px 16px;
+}
+
+.hud-label {
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    -unity-font-style: bold;
+}
+
+.satisfaction-bar-container {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    right: 16px;
+    height: 14px;
+    background-color: rgba(0, 0, 0, 0.5);
+    border-radius: 7px;
+    overflow: hidden;
+}
+
+.satisfaction-bar-fill {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(60, 200, 100);
+    border-radius: 7px;
+    transition-property: width;
+    transition-duration: 0.3s;
+}
+
+.hud-inventory-button {
+    position: absolute;
+    bottom: 40px;
+    right: 16px;
+    width: 120px;
+    height: 44px;
+    background-color: rgb(30, 90, 180);
+    border-radius: 10px;
+    border-width: 0;
+    color: rgb(255, 255, 255);
+    font-size: 16px;
+    cursor: link;
+}
+
+.hud-inventory-button:hover {
+    background-color: rgb(50, 120, 220);
+}
+
+/* ===== Inventory panel ===== */
+
+.inventory-scroll {
+    width: 320px;
+    max-height: 300px;
+    margin-bottom: 16px;
+}
+
+.item-list {
+    align-items: stretch;
+}
+
+.inventory-item-entry {
+    background-color: rgba(255, 255, 255, 0.08);
+    border-radius: 6px;
+    margin-bottom: 4px;
+    padding: 10px 14px;
+    color: rgb(220, 235, 255);
+    font-size: 16px;
+    cursor: link;
+}
+
+.inventory-item-entry:hover {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.inventory-item-selected {
+    background-color: rgba(30, 90, 180, 0.6);
+}

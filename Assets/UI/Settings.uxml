@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="root" class="fullscreen">
+        <ui:VisualElement name="container" class="menu-container">
+            <ui:Label name="title-label" text="Settings" class="title" />
+            <ui:VisualElement name="slider-row" class="slider-row">
+                <ui:Label text="Master" class="slider-label" />
+                <ui:Slider name="master-slider" low-value="0" high-value="1" value="1" class="volume-slider" />
+            </ui:VisualElement>
+            <ui:VisualElement name="slider-row" class="slider-row">
+                <ui:Label text="Music" class="slider-label" />
+                <ui:Slider name="music-slider" low-value="0" high-value="1" value="1" class="volume-slider" />
+            </ui:VisualElement>
+            <ui:VisualElement name="slider-row" class="slider-row">
+                <ui:Label text="SFX" class="slider-label" />
+                <ui:Slider name="sfx-slider" low-value="0" high-value="1" value="1" class="volume-slider" />
+            </ui:VisualElement>
+            <ui:Button name="back-button" text="Back" class="menu-button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

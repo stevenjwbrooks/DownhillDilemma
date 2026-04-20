@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement name="mountain-card" class="mountain-card">
+        <ui:Label name="card-name-label" text="Mountain Name" class="card-title" />
+        <ui:VisualElement name="locked-overlay" class="locked-overlay hidden">
+            <ui:Label name="requirement-label" text="Locked" class="requirement-label" />
+        </ui:VisualElement>
+        <ui:Button name="select-button" text="Select" class="menu-button" />
+    </ui:VisualElement>
+</ui:UXML>
